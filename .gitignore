@@ -1,0 +1,9 @@
+.venv/
+.streamlit/
+mydoc.pdf
+__pycache__/
+step1.py
+step2.py
+step3.py
+step4.py
+step5.py
